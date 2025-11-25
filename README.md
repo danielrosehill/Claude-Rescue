@@ -1,5 +1,9 @@
 # Claude Rescue
 
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blue?logo=anthropic)](https://claude.ai/code)
+[![Claude Code Projects](https://img.shields.io/badge/More%20Claude%20Code-Projects-orange)](https://github.com/danielrosehill/Claude-Code-Repos-Index)
+[![GitHub Index](https://img.shields.io/badge/GitHub-Master%20Index-green)](https://github.com/danielrosehill/Github-Master-Index)
+
 WIP/Idea Placeholder Repo.
 
 ## Summary
@@ -48,5 +52,7 @@ If "Yes" bash script just deletes the elevated permissions so that Claude is avi
 
 If "no" bash script uninstalls Claude then reboots OS.
 
+---
 
+To view an index of my Claude Code related projects, [click here](https://github.com/danielrosehill/Claude-Code-Repos-Index).
 
