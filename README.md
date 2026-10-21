@@ -2,7 +2,7 @@
 
 [![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blue?logo=anthropic)](https://claude.ai/code)
 [![Claude Code Projects](https://img.shields.io/badge/More%20Claude%20Code-Projects-orange)](https://github.com/danielrosehill/Claude-Code-Repos-Index)
-[![GitHub Index](https://img.shields.io/badge/GitHub-Master%20Index-green)](https://github.com/danielrosehill/Github-Master-Index)
+[![GitHub Index](https://img.shields.io/badge/GitHub-Master%20Index-green)](https://github.com/danielrosehill/Start-Here)
 
 WIP/Idea Placeholder Repo.
 
